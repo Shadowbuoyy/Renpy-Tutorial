@@ -8,19 +8,19 @@ label start:
     # add a file (named either "bg room.png" or "bg room.jpg") to the
     # images directory to show it.
 
-    scene bg_bedroom
+    scene bg_bedroom with dissolve
 
     # This shows a character sprite. A placeholder is used, but you can
     # replace it by adding a file named "eileen happy.png" to the images
     # directory.
 
-    show shadowbuoyy base at left
+    show shadowbuoyy base at left with dissolve
 
     # These display lines of dialogue.
 
     shadowbuoyy "Hi! My name is shadowbuoyy!"
 
-    show eileen base at right
+    show eileen base with moveinright
 
     eileen "You've created a new Ren'Py game."
 
