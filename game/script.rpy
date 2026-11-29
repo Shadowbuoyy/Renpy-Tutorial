@@ -1,31 +1,34 @@
 ﻿# The script of the game goes in this file.
 
-# The game starts here.
-
 label start:
-
-    # Show a background. This uses a placeholder by default, but you can
-    # add a file (named either "bg room.png" or "bg room.jpg") to the
-    # images directory to show it.
 
     scene bg_bedroom with dissolve
 
-    # This shows a character sprite. A placeholder is used, but you can
-    # replace it by adding a file named "eileen happy.png" to the images
-    # directory.
+    show eileen base with dissolve
+    eileen "What's your name?"
+    show shadowbuoyy base at left with moveinleft
 
-    show shadowbuoyy base at left with dissolve
+    menu:
+        "My name is Shadowbuoyy.":
+            eileen "That's what I thought!"
 
-    # These display lines of dialogue.
+        "My name is David.":
+            eileen "I'm sorry, I thought you were Shadowbuoyy."
 
-    shadowbuoyy "Hi! My name is shadowbuoyy!"
+        "Say nothing.":
+            jump say_nothing
 
-    show eileen base with moveinright
+    
+    shadowbuoyy "What's your name?"
 
-    eileen "You've created a new Ren'Py game."
+    eileen "My name is Eileen."
 
-    eileen "Once you add a story, pictures, and music, you can release it to the world!"
+ 
 
     # This ends the game.
 
+    return
+
+label say_nothing:
+    eileen "I must be going..."
     return
